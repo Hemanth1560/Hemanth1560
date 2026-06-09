@@ -6,13 +6,18 @@ I build scalable backend systems with Java and Spring Boot. Currently focused on
 
 ### Tech Stack
 - **Languages:** Java, SQL, JavaScript
-- **Frameworks:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate
-- **Databases:** MySQL, PostgreSQL
-- **Tools:** Git, Maven, Postman, IntelliJ IDEA
+- **Frameworks:** Spring Boot, Spring MVC, Spring Data JPA
+- **Databases:** MySQL
+- **Tools:** Git, Maven
 
 ### Featured Projects
-- [Student Management System](link) — Spring Boot CRUD API with JWT auth
-- [E-Commerce Backend](link) — Full backend with orders, products, users
+
+* **Student Management System** — Java-based application for managing student records with CRUD operations and database integration.
+  
+* **Sleep Disorder Prediction & Real-Time Health Monitoring** — Machine learning project that analyzes health-related data to predict sleep disorders and provide real-time monitoring insights.
+  
+* **Personal Portfolio Website** — Responsive portfolio showcasing my skills, projects, and career interests, built using modern web technologies.
+
 
 ### Reach Me
 - LinkedIn: https://www.linkedin.com/in/koneti-hemanth-kumar/
