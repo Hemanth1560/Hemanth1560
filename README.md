@@ -15,5 +15,5 @@ I build scalable backend systems with Java and Spring Boot. Currently focused on
 - [E-Commerce Backend](link) — Full backend with orders, products, users
 
 ### Reach Me
-- LinkedIn: linkedin.com/in/koneti-hemanth-kumar
+- LinkedIn: https://www.linkedin.com/in/koneti-hemanth-kumar/
 - Email: konetihemanth09@gmail.com
